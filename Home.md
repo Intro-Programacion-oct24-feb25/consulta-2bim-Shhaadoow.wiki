@@ -29,5 +29,6 @@ factorial_recursivo(5) # 120
 ## Algo muy importante a tener en cuenta es que si realizamos demasiadas llamadas a la función, podríamos llegar a tener un error del tipo RecursionError. Esto se debe a que todas las llamadas van apilándose y creando un contexto de ejecución, algo que podría llegar a causar un stack overflow. Es por eso por lo que Python lanza ese error, para protegernos de llegar a ese punto.
 # Bibliografía
 https://ccia.ugr.es/~jfv/ed1/c/cdrom/cap6/cap66.htm
+
 https://virtual.cuautitlan.unam.mx/intar/?page_id=185
 https://ellibrodepython.com/recursividad
